@@ -1,0 +1,6 @@
+{
+  "name": "ActionCut",
+  "description": "Grabadora deportiva inteligente por episodios configurables con análisis de movimiento en vivo, recorte automático de segmentos sin acción y organización por fechas.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
